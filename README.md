@@ -263,6 +263,7 @@ dd(
 ## Tests
 
 ```sh
+./vendor/bin/phpunit
 ./vendor/bin/pint
 ./vendor/bin/phpstan analyze
 ```
