@@ -5,6 +5,7 @@ namespace Label84\TagManager\Http\Middleware;
 use Closure;
 use Illuminate\Http\Request;
 use Illuminate\Session\Store as Session;
+use Illuminate\Support\Collection;
 use Label84\TagManager\TagManager;
 
 class TagManagerMiddleware
@@ -25,7 +26,7 @@ class TagManagerMiddleware
 
         if ($this->session->has($sessionName)) {
             $this->tagManager->set(
-                collect((array) $this->session->get($sessionName, []))
+                Collection::wrap($this->session->get($sessionName, []))
             );
 
             $this->session->pull($sessionName);

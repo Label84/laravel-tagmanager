@@ -32,6 +32,14 @@
           "Label84\\TagManager\\": "src"
       }
     },
+    "autoload-dev": {
+      "psr-4": {
+          "Label84\\TagManager\\Tests\\": "tests"
+      }
+    },
+    "scripts": {
+      "test": "phpunit"
+    },
     "minimum-stability": "dev",
     "prefer-stable": true
 }

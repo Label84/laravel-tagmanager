@@ -6,4 +6,5 @@ composer.lock
 /.idea
 /.vscode
 .phpunit.result.cache
+.phpunit.cache
 .php-cs-fixer.cache
